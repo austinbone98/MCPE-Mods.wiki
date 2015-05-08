@@ -1,0 +1,2 @@
+# Welcome to the MCPE-Mods wiki!
+I am Austin, the creator of these mods/modpacks. if you have any questions about any of my products feel free to ask. I am always accepting ideas for new mods and looking for modders.
